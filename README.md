@@ -1,5 +1,9 @@
 # Nano Code PWA Starter
 
+[![Live Demo](https://img.shields.io/badge/demo-live-6d3df5)](https://suzanamillo-art.github.io/nano-code-pwa-starter/) [![Deploy to GitHub Pages](https://github.com/suzanamillo-art/nano-code-pwa-starter/actions/workflows/pages.yml/badge.svg)](https://github.com/suzanamillo-art/nano-code-pwa-starter/actions/workflows/pages.yml) [![MIT License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
+**[Open the live demo](https://suzanamillo-art.github.io/nano-code-pwa-starter/)**
+
 An open-source, mobile-first starter for compact, app-like business presentations that can be installed on a phone home screen.
 
 No framework, no build step and no backend: fork it, edit one configuration file and publish.
@@ -40,6 +44,10 @@ The included workflow publishes the site automatically.
 ## Privacy
 
 The starter contains no analytics, cookies, trackers or data collection. If you add forms, analytics or third-party services, update your privacy notice.
+
+## Roadmap
+
+See the public [ROADMAP.md](ROADMAP.md) and [open issues](https://github.com/suzanamillo-art/nano-code-pwa-starter/issues).
 
 ## Contributing
 
