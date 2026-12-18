@@ -1,0 +1,69 @@
+:root {
+  color-scheme: dark;
+  --accent: #6d3df5;
+  --accent-soft: #9d7cff;
+  --surface: rgba(24, 19, 39, 0.72);
+  --background: #0b0912;
+  --text: #f8f5ff;
+  --muted: #bdb5ce;
+  --border: rgba(255, 255, 255, 0.12);
+  font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--background);
+  color: var(--text);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  min-height: 100vh;
+  margin: 0;
+  overflow-x: hidden;
+  background: radial-gradient(circle at 50% -10%, color-mix(in srgb, var(--accent) 32%, transparent), transparent 42%), var(--background);
+}
+button, a { font: inherit; }
+a { color: inherit; }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--accent-soft); outline-offset: 4px; }
+.ambient { position: fixed; z-index: -1; width: 20rem; height: 20rem; border-radius: 50%; filter: blur(80px); opacity: .24; pointer-events: none; }
+.ambient-one { top: 10%; left: -10rem; background: var(--accent); }
+.ambient-two { right: -12rem; bottom: 8%; background: var(--accent-soft); }
+.shell { width: min(100% - 2rem, 56rem); margin: 0 auto; padding: max(1rem, env(safe-area-inset-top)) 0 max(2rem, env(safe-area-inset-bottom)); }
+.topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.brand { display: inline-flex; align-items: center; gap: .65rem; text-decoration: none; font-weight: 700; }
+.brand-mark { display: grid; width: 2.25rem; height: 2.25rem; place-items: center; border-radius: .75rem; background: linear-gradient(135deg, var(--accent), var(--accent-soft)); }
+.top-actions { display: flex; align-items: center; gap: .8rem; }
+.quiet-link { color: var(--muted); font-size: .85rem; text-decoration: none; }
+.install-button { padding: .65rem .85rem; border: 1px solid var(--border); border-radius: 999px; background: rgba(255,255,255,.07); color: var(--text); cursor: pointer; }
+.hero { padding: clamp(5rem, 15vw, 9rem) 0 3rem; }
+.eyebrow { margin: 0 0 1rem; color: var(--accent-soft); font-size: .76rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+h1 { max-width: 13ch; margin: 0; font-size: clamp(3.2rem, 12vw, 7rem); line-height: .92; letter-spacing: -.065em; }
+.hero-copy { max-width: 36rem; margin: 1.6rem 0 0; color: var(--muted); font-size: clamp(1rem, 3vw, 1.25rem); line-height: 1.6; }
+.card-stack { display: grid; gap: 1rem; }
+.info-card { overflow: hidden; border: 1px solid var(--border); border-radius: 1.5rem; background: var(--surface); box-shadow: 0 24px 80px rgba(0,0,0,.36); backdrop-filter: blur(22px); }
+.card-trigger { display: grid; width: 100%; grid-template-columns: auto 1fr auto; align-items: center; gap: 1rem; padding: 1.25rem; border: 0; background: transparent; color: var(--text); text-align: left; cursor: pointer; }
+.card-number { color: var(--accent-soft); font-size: .7rem; font-weight: 800; letter-spacing: .12em; }
+.card-heading { display: grid; gap: .35rem; }
+.card-heading strong { font-size: 1.2rem; }
+.card-heading small { color: var(--muted); font-size: .84rem; line-height: 1.4; }
+.card-icon { display: grid; width: 2.25rem; height: 2.25rem; place-items: center; border: 1px solid var(--border); border-radius: 50%; font-size: 1.25rem; }
+.card-panel { padding: 0 1.25rem 1.25rem; }
+.card-content { padding-top: 1.25rem; border-top: 1px solid var(--border); color: var(--muted); line-height: 1.65; }
+.card-content p { margin-top: 0; }
+.card-content ul { display: grid; gap: .55rem; margin: 1.25rem 0 0; padding: 0; list-style: none; }
+.card-content li::before { margin-right: .7rem; color: var(--accent-soft); content: "✦"; }
+.contact-actions { display: grid; gap: .65rem; margin-top: 1.2rem; }
+.contact-pill { padding: .85rem 1rem; border: 1px solid var(--border); border-radius: 1rem; background: rgba(255,255,255,.045); color: var(--text); text-decoration: none; }
+.socials { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1.25rem; font-size: .85rem; }
+.socials a { color: var(--accent-soft); }
+footer { display: flex; justify-content: space-between; gap: 1rem; padding: 2rem 0 0; color: var(--muted); font-size: .75rem; }
+footer a { text-decoration: none; }
+.install-dialog { max-width: min(28rem, calc(100% - 2rem)); padding: 1.5rem; border: 1px solid var(--border); border-radius: 1.5rem; background: #171322; color: var(--text); }
+.install-dialog::backdrop { background: rgba(0,0,0,.72); backdrop-filter: blur(6px); }
+.dialog-close { float: right; border: 0; background: transparent; color: var(--muted); font-size: 1.5rem; cursor: pointer; }
+@media (max-width: 36rem) {
+  .quiet-link { display: none; }
+  .install-button { max-width: 9rem; padding: .55rem .7rem; font-size: .72rem; }
+  footer { flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
+}

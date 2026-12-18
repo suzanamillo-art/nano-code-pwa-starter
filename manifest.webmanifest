@@ -1,0 +1,14 @@
+{
+  "name": "Nano Code PWA Starter",
+  "short_name": "Nano Code",
+  "description": "A mobile-first, app-like business presentation.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0912",
+  "theme_color": "#6d3df5",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
